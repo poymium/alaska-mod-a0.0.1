@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "item": "alaska:marinated_venison"
+  },
+  "result": "alaska:cooked_marinated_venison",
+  "experience": 0.35,
+  "cookingtime": 100
+}

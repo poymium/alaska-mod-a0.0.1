@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "alaska:marinated_venison"
+  },
+  "result": "alaska:cooked_marinated_venison",
+  "experience": 0.35,
+  "cookingtime": 200
+}
